@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GK App Studio — Android Utility Apps</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <a class="brand" href="index.html">GK App Studio</a>
+      <nav class="nav-links">
+        <a href="mailto:gknkeles123@gmail.com">Support</a>
+        <a href="app-ads.txt">app-ads.txt</a>
+      </nav>
+    </header>
+
+    <div class="lang-switch">
+      <button class="lang-btn active" data-target="en" onclick="setLang('en')">English</button>
+      <button class="lang-btn" data-target="tr" onclick="setLang('tr')">Türkçe</button>
+    </div>
+
+    <main data-lang="en">
+      <h1>GK App Studio</h1>
+      <p class="meta">Fast, privacy-first, offline Android utilities designed for everyday productivity.</p>
+      <div class="grid">
+        <div class="card app-card">
+          <h3>BioPhoto</h3>
+          <p>Offline biometric, passport, and ID photo creator with automatic framing and print layouts.</p>
+          <div class="app-links">
+            <a href="biophoto/privacy.html">Privacy Policy</a>
+            <a href="biophoto/terms.html">Terms of Use</a>
+          </div>
+        </div>
+        <div class="card app-card">
+          <h3>QuickSign PDF</h3>
+          <p>Fast, private, on-device PDF signature and document export utility.</p>
+          <div class="app-links">
+            <a href="quicksign/privacy.html">Privacy Policy</a>
+            <a href="quicksign/terms.html">Terms of Use</a>
+          </div>
+        </div>
+        <div class="card app-card">
+          <h3>Yüzen Prompter</h3>
+          <p>Floating teleprompter overlay for smooth video recording over any camera app.</p>
+          <div class="app-links">
+            <a href="yuzen-prompter/privacy.html">Privacy Policy</a>
+            <a href="yuzen-prompter/terms.html">Terms of Use</a>
+          </div>
+        </div>
+        <div class="card app-card">
+          <h3>JobCard & Quote PDF</h3>
+          <p>On-device field service job cards, work orders, and instant PDF price quotes.</p>
+          <div class="app-links">
+            <a href="jobcard/privacy.html">Privacy Policy</a>
+            <a href="jobcard/terms.html">Terms of Use</a>
+          </div>
+        </div>
+        <div class="card app-card">
+          <h3>GigProfit</h3>
+          <p>Personal earnings, fuel, and expense calculator for couriers, drivers, and gig workers.</p>
+          <div class="app-links">
+            <a href="gigprofit/privacy.html">Privacy Policy</a>
+            <a href="gigprofit/terms.html">Terms of Use</a>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <main data-lang="tr" class="hidden">
+      <h1>GK App Studio</h1>
+      <p class="meta">Günlük işleriniz için hızlı, gizlilik odaklı ve cihaz içi çalışan Android yardımcı uygulamaları.</p>
+      <div class="grid">
+        <div class="card app-card">
+          <h3>BioPhoto</h3>
+          <p>Otomatik kadrajlama ve baskı şablonlarıyla çevrimdışı biyometrik, pasaport ve kimlik fotoğrafı oluşturucu.</p>
+          <div class="app-links">
+            <a href="biophoto/privacy.html">Gizlilik Politikası</a>
+            <a href="biophoto/terms.html">Kullanım Koşulları</a>
+          </div>
+        </div>
+        <div class="card app-card">
+          <h3>QuickSign PDF</h3>
+          <p>Hızlı, gizli ve tamamen cihaz içi PDF imzalama ve belge dışa aktarma aracı.</p>
+          <div class="app-links">
+            <a href="quicksign/privacy.html">Gizlilik Politikası</a>
+            <a href="quicksign/terms.html">Kullanım Koşulları</a>
+          </div>
+        </div>
+        <div class="card app-card">
+          <h3>Yüzen Prompter</h3>
+          <p>Herhangi bir kamera uygulamasının üzerinde çalışan kayan ekranlı teleprompter.</p>
+          <div class="app-links">
+            <a href="yuzen-prompter/privacy.html">Gizlilik Politikası</a>
+            <a href="yuzen-prompter/terms.html">Kullanım Koşulları</a>
+          </div>
+        </div>
+        <div class="card app-card">
+          <h3>JobCard & Quote PDF</h3>
+          <p>Saha teknisyenleri ve ustalar için cihaz içi iş kartı, servis formu ve hızlı PDF fiyat teklifi oluşturucu.</p>
+          <div class="app-links">
+            <a href="jobcard/privacy.html">Gizlilik Politikası</a>
+            <a href="jobcard/terms.html">Kullanım Koşulları</a>
+          </div>
+        </div>
+        <div class="card app-card">
+          <h3>GigProfit</h3>
+          <p>Kuryeler, sürücüler ve serbest çalışanlar için kişisel gelir, yakıt ve gider hesaplama takip aracı.</p>
+          <div class="app-links">
+            <a href="gigprofit/privacy.html">Gizlilik Politikası</a>
+            <a href="gigprofit/terms.html">Kullanım Koşulları</a>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      &copy; 2026 GK App Studio &bull; Support / Destek: <a href="mailto:gknkeles123@gmail.com">gknkeles123@gmail.com</a>
+    </footer>
+  </div>
+  <script>
+function setLang(lang) {
+  document.querySelectorAll('[data-lang]').forEach(function(el) {
+    el.classList.toggle('hidden', el.getAttribute('data-lang') !== lang);
+  });
+  document.querySelectorAll('.lang-btn').forEach(function(btn) {
+    btn.classList.toggle('active', btn.getAttribute('data-target') === lang);
+  });
+}
+(function() {
+  var userLang = (navigator.language || '').toLowerCase();
+  setLang(userLang.startsWith('tr') ? 'tr' : 'en');
+})();
+</script>
+</body>
+</html>
